@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Anindya's Playlist 🌿🐸</title>
+  <meta name="description" content="Today's Playlist milik Anindya — playlist One OK Rock." />
+  <style>
+    :root {
+      --green-1: #e8f9e9;
+      --green-2: #b9e9a8;
+      --green-3: #64c179;
+      --card: #ffffffcc;
+      --shadow: 0 6px 16px rgba(0,0,0,0.1);
+      --radius: 16px;
+      font-family: 'Poppins', 'Inter', sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, var(--green-1) 0%, var(--green-2) 100%);
+      color: #1e4f2b;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px 10px 80px;
+      box-sizing: border-box;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    header {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.6);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      width: 100%;
+      max-width: 500px;
+      margin-bottom: 20px;
+      z-index: 5;
+    }
+
+    .frog-illustration {
+      width: 90px;
+      height: 90px;
+      margin: 0 auto 10px;
+      position: relative;
+    }
+
+    h1 {
+      font-size: 1.4rem;
+      margin: 0;
+      color: var(--green-3);
+    }
+
+    .lead {
+      font-size: 0.9rem;
+      margin-top: 6px;
+      color: #2c6b3e;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      width: 100%;
+      max-width: 500px;
+      z-index: 3;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 14px 16px;
+      text-align: left;
+    }
+
+    .title {
+      font-weight: 700;
+      color: #145a2f;
+      margin: 0;
+      font-size: 1.1rem;
+    }
+
+    .artist {
+      color: #2b6b49;
+      margin: 4px 0;
+      font-size: 0.9rem;
+    }
+
+    .under {
+      font-size: 0.8rem;
+      color: #1b5b35;
+      text-decoration: underline;
+    }
+
+    /* 💚 tambahan frame hijau untuk player */
+    .sp-player {
+      margin-top: 10px;
+      width: 100%;
+      height: 92px;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #a6e8a2; /* hijau lembut full */
+      padding: 6px;
+      box-sizing: border-box;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .sp-player iframe {
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      border: none;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.85rem;
+      color: #2f6f3f;
+      text-align: center;
+    }
+
+    /* ========== KATAK ANIMASI ========= */
+    @keyframes hop {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    @keyframes blink {
+      0%, 90%, 100% { transform: scaleY(1); }
+      95% { transform: scaleY(0.2); }
+    }
+
+    @keyframes floatBubbles {
+      0% { transform: translateY(0); opacity: 0.7; }
+      100% { transform: translateY(-40px); opacity: 0; }
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.3; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.2); }
+    }
+
+    .frog-illustration svg {
+      animation: hop 3s infinite ease-in-out;
+    }
+
+    .frog-eyes circle {
+      transform-origin: center;
+      animation: blink 4s infinite;
+    }
+
+    /* Bubbles 🫧 */
+    .bubble {
+      position: absolute;
+      bottom: 0;
+      background: rgba(255,255,255,0.6);
+      border-radius: 50%;
+      animation: floatBubbles 4s ease-in infinite;
+    }
+
+    .bubble:nth-child(1) { width: 6px; height: 6px; left: 40%; animation-delay: 0s; }
+    .bubble:nth-child(2) { width: 10px; height: 10px; left: 55%; animation-delay: 1s; }
+    .bubble:nth-child(3) { width: 8px; height: 8px; left: 48%; animation-delay: 2s; }
+
+    /* Stars 🌟 */
+    .star {
+      position: absolute;
+      width: 6px;
+      height: 6px;
+      background: #fff6c2;
+      border-radius: 50%;
+      animation: twinkle 2.5s infinite ease-in-out;
+    }
+
+    .star:nth-child(1) { top: 10%; left: 30%; animation-delay: 0s; }
+    .star:nth-child(2) { top: 20%; left: 70%; animation-delay: 1s; }
+    .star:nth-child(3) { top: 5%; left: 50%; animation-delay: 2s; }
+
+    /* Lotus 🌸 */
+    .lotus {
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 120px;
+      height: 60px;
+      background: radial-gradient(circle at center, #a6d89e 0%, #4da762 100%);
+      border-radius: 50%;
+      z-index: 0;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="frog-illustration">
+      <div class="lotus"></div>
+      <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g1" x1="0" x2="1">
+            <stop offset="0" stop-color="#7fe07a" />
+            <stop offset="1" stop-color="#4db86b" />
+          </linearGradient>
+        </defs>
+        <g transform="translate(0,6)">
+          <ellipse cx="100" cy="110" rx="72" ry="58" fill="url(#g1)" stroke="#3a8c4b" stroke-width="4" />
+          <circle cx="72" cy="108" r="10" fill="#ffb6c1" opacity="0.55" />
+          <circle cx="128" cy="108" r="10" fill="#ffb6c1" opacity="0.55" />
+          <g class="frog-eyes">
+            <ellipse cx="70" cy="62" rx="22" ry="20" fill="#fff" stroke="#2f6f3f" stroke-width="3" />
+            <ellipse cx="130" cy="62" rx="22" ry="20" fill="#fff" stroke="#2f6f3f" stroke-width="3" />
+            <circle cx="70" cy="66" r="7" fill="#15321f" />
+            <circle cx="130" cy="66" r="7" fill="#15321f" />
+          </g>
+          <path d="M70 86 Q100 104 130 86" stroke="#1c5d39" stroke-width="4" fill="none" stroke-linecap="round" />
+          <path d="M96 98 Q100 106 104 98" fill="#ff7aa2" opacity="0.9" />
+          <path d="M98 44 C88 22, 64 32, 66 46 C78 42, 92 34, 98 44" fill="#2f9a51" stroke="#1d7a39" stroke-width="1"/>
+        </g>
+      </svg>
+      <!-- Bubbles -->
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <div class="bubble"></div>
+      <!-- Stars -->
+      <div class="star"></div>
+      <div class="star"></div>
+      <div class="star"></div>
+    </div>
+    <h1>🐸 Anindya's Playlist</h1>
+    <p class="lead">Klik play untuk dengarkan preview One OK Rock 🎧</p>
+  </header>
+
+  <main class="content">
+    <section class="card">
+      <h2 class="title">+Matter</h2>
+      <div class="artist">One OK Rock</div>
+      <a class="under" href="https://open.spotify.com/track/2ZdQBK8hrh3ZaXQpVnFSn7" target="_blank">Buka di Spotify</a>
+      <div class="sp-player">
+        <iframe src="https://open.spotify.com/embed/track/2ZdQBK8hrh3ZaXQpVnFSn7" allowtransparency="true" allow="encrypted-media"></iframe>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="title">Delusional:All</h2>
+      <div class="artist">One OK Rock</div>
+      <a class="under" href="https://open.spotify.com/track/61f3iPQRIe0I6CSj7qJdi3" target="_blank">Buka di Spotify</a>
+      <div class="sp-player">
+        <iframe src="https://open.spotify.com/embed/track/61f3iPQRIe0I6CSj7qJdi3" allowtransparency="true" allow="encrypted-media"></iframe>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 class="title">Tropical Therapy</h2>
+      <div class="artist">One OK Rock</div>
+      <a class="under" href="https://open.spotify.com/track/0aXrPDQKpsGlZKVzEnurSK" target="_blank">Buka di Spotify</a>
+      <div class="sp-player">
+        <iframe src="https://open.spotify.com/embed/track/0aXrPDQKpsGlZKVzEnurSK" allowtransparency="true" allow="encrypted-media"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Made with 🐸💚 by Anindya
+  </footer>
+</body>
+</html>
